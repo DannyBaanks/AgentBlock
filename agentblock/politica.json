@@ -1,0 +1,42 @@
+{
+  "_licencia": "SPDX-License-Identifier: Apache-2.0",
+  "_nota": "Lo que trae AgentBlock. No la edites: tus agregados van en /etc/agentblock/local.json. Las rutas son dentro de tu carpeta personal.",
+  "nombres": ["codex", "codex.js", "claude", "agy", "opencode", "grok", "cursor-agent", "copilot", "gemini", "aider", "goose"],
+  "navegadores": ["brave", "chrome", "chromium", "firefox", "msedge", "opera", "vivaldi-bin"],
+  "instalacion": [".local/share/claude", ".codex/packages", ".grok/downloads", ".opencode/bin", ".local/share/cursor-agent",
+    ".nvm/versions/node/*/lib/node_modules/@openai/codex", ".local/node-*/lib/node_modules/@openai/codex",
+    ".nvm/versions/node/*/lib/node_modules/@anthropic-ai/claude-code", ".local/node-*/lib/node_modules/@anthropic-ai/claude-code"],
+  "motores": [".nvm/versions/node/*/bin/node", ".local/node-*/bin/node", ".bun/bin/bun", ".local/bin/bun", ".local/bin/agy", ".local/bin/copilot"],
+  "motores_sistema": ["/usr/bin/node", "/usr/bin/nodejs", "/usr/bin/bun", "/usr/bin/env"],
+  "lectura": [".claude", ".claude.json", ".codex", ".gemini", ".grok", ".cursor", ".copilot", ".config/opencode", ".local/share/opencode", ".nvm/versions", ".local/node-*"],
+  "historial": [".claude/projects", ".claude/sessions", ".claude/todos", ".claude/history.jsonl", ".claude/statsig", ".claude/telemetry", ".claude/.credentials.json",
+    ".codex/sessions", ".codex/archived_sessions", ".codex/log", ".codex/sqlite", ".codex/auth.json", ".codex/installation_id", ".codex/tmp", ".codex/.tmp", ".codex/thread-writer-locks", ".codex/models_cache.json",
+    ".local/share/opencode/storage", ".local/share/opencode/log", ".grok/sessions", ".grok/logs"],
+  "temporales": ["/tmp/claude-{uid}"],
+  "historial_por_nombre": [".codex", ".local/share/opencode"],
+  "jaulas": {
+    "Steam": {"nombres": ["steam"], "crear": [".steam", ".local/share/Steam"], "carpetas": [".steam", ".steampath", ".steampid", ".local/share/Steam", ".var/app/com.valvesoftware.Steam"]},
+    "Lutris": {"nombres": ["lutris"], "crear": [".local/share/lutris", ".config/lutris", ".cache/lutris", ".local/share/icons/hicolor/128x128/apps"], "carpetas": [".local/share/lutris", ".config/lutris", ".cache/lutris", ".var/app/net.lutris.Lutris"]},
+    "Heroic": {"nombres": ["heroic"], "crear": [".config/heroic"], "carpetas": [".config/heroic", "Games/Heroic", ".var/app/com.heroicgameslauncher.hgl"]},
+    "Minecraft": {"nombres": ["minecraft-launc"], "crear": [".minecraft"], "carpetas": [".minecraft"]},
+    "Prism": {"nombres": ["prismlauncher"], "crear": [".local/share/PrismLauncher"], "carpetas": [".local/share/PrismLauncher", ".var/app/org.prismlauncher.PrismLauncher"]},
+    "Itch": {"nombres": ["itch"], "crear": [".itch", ".config/itch"], "carpetas": [".itch", ".config/itch"]},
+    "Bottles": {"nombres": ["bottles"], "crear": [".local/share/bottles"], "carpetas": [".local/share/bottles", ".var/app/com.usebottles.bottles"]},
+    "Minigalaxy": {"nombres": ["minigalaxy"], "crear": [".config/minigalaxy", ".cache/minigalaxy"], "carpetas": [".config/minigalaxy", ".cache/minigalaxy", "GOG Games"]}
+  },
+  "comunes": [".config/gtk-3.0", ".config/gtk-4.0", ".config/fontconfig", ".config/user-dirs.dirs", ".config/user-dirs.locale", ".config/dconf", ".config/pulse/cookie",
+    ".local/share/fonts", ".local/share/icons", ".local/share/themes", ".fonts", ".icons", ".themes", ".cache/fontconfig", ".Xauthority"],
+  "pantalla_y_sonido": ["/tmp/.X11-unix", "/run/user/{uid}/wayland-0", "/run/user/{uid}/wayland-1", "/run/user/{uid}/pulse", "/run/user/{uid}/pipewire-0", "/run/user/{uid}/.mutter-Xwaylandauth.*", "/run/user/{uid}/gdm/Xauthority"],
+  "sueltas": ["/tmp", "/var/tmp", "/dev/shm", "/run/user/{uid}"],
+  "ejecutores": [
+    {"nombre": "servidor MCP", "programa": "((?i:mcps?)(?![a-z])|(?i:mcp[-_]?serv)|modelcontextprotocol)"},
+    {"nombre": "servidor MCP", "comando": "^(\\S*/)?(bunx?|node|nodejs|deno|python[0-9.]*|uvx?|pipx|npx|npm|pnpm|yarn|tsx|ts-node|java|ruby|php|perl|bash|sh)( (run|x|exec|tool|dlx))*( -\\S+)*( (run|x|exec))? \\S*((?i:mcps?)(?![a-z])|(?i:mcp[-_]?serv)|modelcontextprotocol)"},
+    {"nombre": "codex", "programa": "/.codex/plugins/"},
+    {"nombre": "codex", "comando": "(^|/)node \\S*/@openai/codex/bin/codex\\.js( |$)"}
+  ],
+  "modelos": ["api.anthropic.com", "platform.claude.com", "console.anthropic.com",
+    "chatgpt.com", "api.openai.com", "auth.openai.com",
+    "generativelanguage.googleapis.com", "cloudcode-pa.googleapis.com", "daily-cloudcode-pa.googleapis.com", "oauth2.googleapis.com",
+    "api.x.ai", "accounts.x.ai", "cli-chat-proxy.grok.com",
+    "opencode.ai", "openrouter.ai", "integrate.api.nvidia.com", "api.deepseek.com", "api.githubcopilot.com", "api2.cursor.sh"]
+}

@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+[Desktop Entry]
+Type=Application
+Name=Abrir en jaula
+Comment=Abre un programa sin que pueda ver tus archivos, claves ni navegador
+Exec=env PYTHONPATH=/opt/agentblock /usr/bin/python3 -P -m agentblock.jaula %f
+Icon=security-high-symbolic
+NoDisplay=true
+MimeType=application/x-executable;application/x-pie-executable;application/x-sharedlib;application/vnd.appimage;application/x-iso9660-appimage;application/x-shellscript;application/x-desktop;application/x-ms-dos-executable;application/vnd.microsoft.portable-executable;application/x-msi;

@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: Apache-2.0
+[Unit]
+Description=AgentBlock: frena lo que hacen los agentes de IA
+# Antes de que alguien entre a su sesión, para que ningún agente le gane.
+DefaultDependencies=no
+After=local-fs.target sys-fs-bpf.mount
+Before=systemd-user-sessions.service display-manager.service
+Wants=agentblock-compuerta.service
+
+[Service]
+Type=notify
+TimeoutStartSec=30
+Environment=PYTHONPATH=/opt/agentblock PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -P -m agentblock.servicio /opt/agentblock/agentblock/politica.json
+RuntimeDirectory=agentblock
+RuntimeDirectoryPreserve=yes
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

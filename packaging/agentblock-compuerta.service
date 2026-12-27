@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: Apache-2.0
+[Unit]
+Description=AgentBlock: compuerta que solo deja pasar a los modelos
+After=network.target
+
+[Service]
+Environment=PYTHONPATH=/opt/agentblock PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -P -m agentblock.compuerta /opt/agentblock/agentblock/politica.json
+DynamicUser=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+MemoryMax=256M
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=multi-user.target

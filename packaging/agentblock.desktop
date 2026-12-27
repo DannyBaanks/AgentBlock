@@ -1,0 +1,9 @@
+# SPDX-License-Identifier: Apache-2.0
+[Desktop Entry]
+Type=Application
+Name=AgentBlock
+Comment=Un switch para frenar a los agentes
+Exec=env PYTHONPATH=/opt/agentblock /usr/bin/python3 -P -m agentblock.ventana
+Icon=security-high-symbolic
+Categories=Utility;Security;
+StartupWMClass=agentblock.Ventana

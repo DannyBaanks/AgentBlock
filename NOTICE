@@ -1,0 +1,7 @@
+AgentBlock
+Copyright 2026 The AgentBlock Authors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE), except the
+in-kernel program: bpf/agentblock.bpf.c and its compiled form,
+agentblock/agentblock.bpf.o, are licensed under GPL-2.0-only
+(see LICENSES/GPL-2.0-only.txt). The corresponding source is included.
